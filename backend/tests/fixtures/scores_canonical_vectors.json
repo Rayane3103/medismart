@@ -1,0 +1,115 @@
+{
+  "_comment_": "Canonical smoke vectors for the replacement score catalog.",
+  "version": "2.0",
+  "tolerance_pct": 0.001,
+  "vectors": [
+    {
+      "score_code": "cha2ds2_va",
+      "name": "78yo with HTA, diabetes and prior stroke",
+      "inputs": {
+        "age": 78,
+        "chf": false,
+        "hypertension": true,
+        "diabetes": true,
+        "stroke_tia": true,
+        "vascular_disease": false
+      },
+      "expected": {
+        "result_value": 6,
+        "result_label": "6 points",
+        "risk_level": "high",
+        "risk_label": "Risque eleve"
+      }
+    },
+    {
+      "score_code": "stop_bang",
+      "name": "High STOP-BANG",
+      "inputs": {
+        "snoring": true,
+        "tired": true,
+        "observed_apnea": false,
+        "hypertension": true,
+        "bmi": 36.0,
+        "age": 55,
+        "neck_cm": 42.0,
+        "sex": "M"
+      },
+      "expected": {
+        "result_value": 7,
+        "result_label": "7 points",
+        "risk_level": "high",
+        "risk_label": "Risque eleve"
+      }
+    },
+    {
+      "score_code": "abcd2",
+      "name": "Moderate ABCD2",
+      "inputs": {
+        "age_ge_60": true,
+        "bp_ge_140_90": true,
+        "clinical_features": "speech_no_weakness",
+        "duration": "10_59",
+        "diabetes": false
+      },
+      "expected": {
+        "result_value": 4,
+        "result_label": "4 points",
+        "risk_level": "moderate",
+        "risk_label": "Risque modere"
+      }
+    },
+    {
+      "score_code": "wells_tvp",
+      "name": "Moderate DVT probability",
+      "inputs": {
+        "active_cancer": false,
+        "paralysis_immobilization": false,
+        "bedridden_surgery": true,
+        "localized_tenderness": true,
+        "entire_leg_swollen": false,
+        "calf_swelling": false,
+        "pitting_edema": false,
+        "collateral_veins": false,
+        "previous_dvt": false,
+        "alternative_diagnosis": false
+      },
+      "expected": {
+        "result_value": 2,
+        "result_label": "2 points",
+        "risk_level": "moderate",
+        "risk_label": "Risque modere"
+      }
+    },
+    {
+      "score_code": "rcri",
+      "name": "High perioperative cardiac risk",
+      "inputs": {
+        "high_risk_surgery": true,
+        "ischemic_heart_disease": true,
+        "heart_failure": false,
+        "cerebrovascular_disease": false,
+        "insulin_therapy": false,
+        "creatinine_gt_2": false
+      },
+      "expected": {
+        "result_value": 2,
+        "result_label": "2 points",
+        "risk_level": "high",
+        "risk_label": "Risque eleve"
+      }
+    },
+    {
+      "score_code": "precise_dapt",
+      "name": "High bleeding risk threshold",
+      "inputs": {
+        "score_value": 25
+      },
+      "expected": {
+        "result_value": 25,
+        "result_label": "25 points",
+        "risk_level": "high",
+        "risk_label": "Risque hemorragique eleve"
+      }
+    }
+  ]
+}

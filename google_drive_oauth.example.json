@@ -1,0 +1,6 @@
+{
+  "installed": {
+    "client_id": "YOUR_GOOGLE_OAUTH_DESKTOP_CLIENT_ID.apps.googleusercontent.com",
+    "redirect_uri": "http://127.0.0.1:8000/api/google-drive/oauth2/callback"
+  }
+}
